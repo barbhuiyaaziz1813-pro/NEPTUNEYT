@@ -1,6 +1,6 @@
 -- ============================================================
--- @THUG_VIP | TELEGRAM: https://t.me/addlist/jm94YRAFt_c0NzBk
--- NEPTUNE MODS PAID SRC LEAKED BY THUG
+--  TELEGRAM: https://t.me/Neptune_yt
+-- NEPTUNE MODS PAID SRC
 -- ============================================================
   BRPlayerCharacterBase = {
   ServerRPC = {},
